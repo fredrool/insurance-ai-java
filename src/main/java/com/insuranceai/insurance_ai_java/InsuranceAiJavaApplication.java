@@ -1,0 +1,13 @@
+package com.insuranceai.insurance_ai_java;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class InsuranceAiJavaApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(InsuranceAiJavaApplication.class, args);
+	}
+
+}
